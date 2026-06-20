@@ -1,0 +1,6 @@
+{
+    "title": "My AI testing project",
+    "signal": "Users' audio input",
+    "expected_output": "A summary report",
+    "prototype_stage": "week2 kickoff"
+}

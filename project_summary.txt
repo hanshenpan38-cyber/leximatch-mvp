@@ -1,0 +1,3 @@
+Project Title: My AI testing project
+Main Signal: Users' audio input
+Expected Web Output: A summary report
